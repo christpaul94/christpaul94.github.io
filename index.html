@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paul Christ — CV & Links</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e6e8ec;
+      --muted: #9aa3b2;
+      --border: #2a2f3a;
+      --accent: #cfd6e3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    .role { color: var(--muted); margin: 0 0 20px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px; }
+    .links a {
+      color: var(--text);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .links a:hover { border-color: var(--accent); }
+    section { margin-top: 28px; }
+    h2 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin: 0 0 14px;
+    }
+    .item { margin-bottom: 14px; }
+    .item-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Paul Christ</h1>
+    <p class="role">Physiker · Photonik &amp; Metrologie · Berlin</p>
+
+    <div class="links">
+      <a href="https://www.linkedin.com/in/DEIN-PROFIL/">LinkedIn</a>
+      <a href="https://github.com/christpaul94">GitHub</a>
+      <a href="mailto:DEINE@MAIL.DE">E-Mail</a>
+      <a href="cv.pdf">CV (PDF)</a>
+    </div>
+
+    <section>
+      <h2>Stationen</h2>
+      <div class="item">
+        <div class="item-head"><strong>Wissenschaftlicher Mitarbeiter / Ph.D.</strong><span class="meta">seit 2026</span></div>
+        <div class="meta">PTB Berlin (Kooperation HU Berlin)</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ausbildung</h2>
+      <div class="item">
+        <div class="item-head"><strong>M.Sc. Physik</strong><span class="meta">2026</span></div>
+        <div class="meta">TU Darmstadt</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
